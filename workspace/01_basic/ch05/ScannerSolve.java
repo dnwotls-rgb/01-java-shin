@@ -24,11 +24,11 @@ public class ScannerSolve {
         System.out.print("영어점수 : ");
         int eng = scanner.nextInt();
 
-        System.out.print("평균 : ");
-        double average = (double)(kor + eng) / 2;
+        int sum = kor + eng;
+        double avg = (double)sum/2;
 
 
-        System.out.printf("입력결과 - 이름: %s, 총점: %d, 평균: %.1f", name, (kor+eng), average);
+        System.out.printf("입력결과 - 이름: %s, 총점: %d, 평균: %.1f", name, sum, avg);
 
 
         scanner.close();
